@@ -25,6 +25,10 @@
 
 |日期|标题|论文|代码|推荐指数|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-11-27|[Metric-VLA] Metric-VLA: Closing the Loop Between 3D Object Pose and Action|[[pdf]](http://arxiv.org/abs/2611.37830v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[CoDex] CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation|[[pdf]](http://arxiv.org/abs/2611.37396v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Where Do You Mean? Relational Belief Communication for Functional Robot Cooperation|[[pdf]](http://arxiv.org/abs/2611.37673v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[ChipArc] ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory|[[pdf]](http://arxiv.org/abs/2611.37679v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|[Humanoid] NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation|[[pdf]](http://arxiv.org/abs/2611.27499v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|Can Vision-Language Models Synthesize Executable Game-Playing Programs?|[[pdf]](http://arxiv.org/abs/2611.27741v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-13|[VLAN] VLAN: Vision-Language Accessible Navigation|[[pdf]](http://arxiv.org/abs/2611.18346v1)|⚠️|⭐️⭐️⭐️|
@@ -464,6 +468,6 @@
 
 ## 📊 统计
 
-- 论文总数：439篇
+- 论文总数：443篇
 - 代码实现：6个
 - 最后更新：2026年11月

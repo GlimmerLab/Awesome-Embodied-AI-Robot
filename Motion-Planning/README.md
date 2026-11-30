@@ -32,6 +32,11 @@ This directory collects papers and code implementations related to motion planni
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-11-27|[Humanoid] Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots|[[pdf]](http://arxiv.org/abs/2611.37799v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[ALV] ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision|[[pdf]](http://arxiv.org/abs/2611.37854v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Exposure-Window Online Occupancy Calibration and Learned Backups for Safe Navigation Among Moving Obstacles|[[pdf]](http://arxiv.org/abs/2611.37657v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[DPMPC] DPMPC: Learning Diffusion Priors for Model Predictive Control|[[pdf]](http://arxiv.org/abs/2611.37845v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?|[[pdf]](http://arxiv.org/abs/2611.37938v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|[Humanoid] S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals|[[pdf]](http://arxiv.org/abs/2611.27552v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|What Must a Model Tell a Planner? Outcome Interfaces for Risk-Aware Planning After Robot Damage|[[pdf]](http://arxiv.org/abs/2611.27939v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|[GeoSDF-Diff] GeoSDF-Diff: Geometry-Aware Diffusion Planning for Collision-Free Trajectories|[[pdf]](http://arxiv.org/abs/2611.27373v1)|⚠️|⭐️⭐️⭐️|
@@ -651,6 +656,6 @@ This directory collects papers and code implementations related to motion planni
 
 ## 📊 Statistics
 
-- Total Papers: 626
+- Total Papers: 631
 - Code Implementations: 8
 - Last Updated: November 2026

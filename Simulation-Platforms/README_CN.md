@@ -39,6 +39,13 @@
 
 |日期|标题|论文|代码|推荐指数|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-11-27|[Trajectory] CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation|[[pdf]](http://arxiv.org/abs/2611.37948v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[RoboHome] RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation|[[pdf]](http://arxiv.org/abs/2611.37700v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Integrated planning and control for obstacle-aware spill-free liquid transport|[[pdf]](http://arxiv.org/abs/2611.37555v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[Pisco Sour] Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving|[[pdf]](http://arxiv.org/abs/2611.37909v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[Bench the Weights] Bench the Weights: Can AI Agents Debug Neural Networks?|[[pdf]](http://arxiv.org/abs/2611.37936v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[en] When Hospital Robots Ask Staff for Help: Forecasting Human Support in Robot Dispatch|[[pdf]](http://arxiv.org/abs/2611.37626v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[MultiVerse] MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses|[[pdf]](http://arxiv.org/abs/2611.37957v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|Generalist Action Critic: Harnessing Frontier Models in Autonomous Driving|[[pdf]](http://arxiv.org/abs/2611.27804v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|Where Delay Compensation Belongs in a Decentralized Mean-Field-Game Swarm with a Control-Barrier Safety Filter|[[pdf]](http://arxiv.org/abs/2611.27540v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|Joint Optimization of Fleet Size, Localization Infrastructure, and Trajectories for Multi-AUV Persistent Monitoring|[[pdf]](http://arxiv.org/abs/2611.27539v1)|⚠️|⭐️⭐️⭐️|
@@ -641,6 +648,6 @@
 
 ## 📊 统计
 
-- 论文总数：616篇
+- 论文总数：623篇
 - 代码实现：21个
 - 最后更新：2026年11月

@@ -26,6 +26,9 @@ This directory collects papers and code implementations related to environment p
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-11-27|[en] On the Design, Control, and Experimental Evaluation of a Soft, VLM-Driven Reconfigurable Shock-Absorbing Exoskeleton for UAVs|[[pdf]](http://arxiv.org/abs/2611.37358v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[en] Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G|[[pdf]](http://arxiv.org/abs/2611.37337v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[en] The Spindle Lidar Codec: Point Cloud Compression for Spinning Lidars|[[pdf]](http://arxiv.org/abs/2611.37689v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|An Autonomous Adaptive Learning System for Robotic Grasping in the Circular Factory|[[pdf]](http://arxiv.org/abs/2611.27782v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|Real-time neuromorphic audio and vision perception for autonomous robotic applications: Integration and experimental evaluation on a rover platform|[[pdf]](http://arxiv.org/abs/2611.27953v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|Redesigning Neural Networks to Not be Confidently Wrong even to Strong Adversarial Attacks|[[pdf]](http://arxiv.org/abs/2611.27811v1)|⚠️|⭐️⭐️⭐️|
@@ -515,6 +518,6 @@ This directory collects papers and code implementations related to environment p
 
 ## 📊 Statistics
 
-- Total Papers: 491
+- Total Papers: 494
 - Code Implementations: 8
 - Last Updated: November 2026

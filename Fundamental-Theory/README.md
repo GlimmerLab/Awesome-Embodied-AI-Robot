@@ -18,6 +18,9 @@ This directory collects papers and code implementations related to fundamental t
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-11-27|Structuring Robotic Harnesses Through Adversarial and Collaborative Play|[[pdf]](http://arxiv.org/abs/2611.37676v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Rectifying Latent Dynamics inside Looped Transformers|[[pdf]](http://arxiv.org/abs/2611.37814v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[From Space to Math] From Space to Math: Teaching MLLMs to Abstract Spatial Reasoning as Mathematics|[[pdf]](http://arxiv.org/abs/2611.37699v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|[StereoVLM] StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning|[[pdf]](http://arxiv.org/abs/2611.27915v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|[$\mathtt{DistP}$] $\mathtt{DistP}$: Scaling Local-Update Training with Zero-Shot Hyperparameter Transfer|[[pdf]](http://arxiv.org/abs/2611.27808v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|Neural Defend ARCAS 290M: A Robust Foundation Model for AI-Generated Audio Detection|[[pdf]](http://arxiv.org/abs/2611.27784v1)|⚠️|⭐️⭐️⭐️|
@@ -784,6 +787,6 @@ This directory collects papers and code implementations related to fundamental t
 
 ## 📊 Statistics
 
-- Total Papers: 763
+- Total Papers: 766
 - Code Implementations: 5
 - Last Updated: November 2026

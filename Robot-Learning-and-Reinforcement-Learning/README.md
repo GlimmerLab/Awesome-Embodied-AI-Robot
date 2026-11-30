@@ -47,6 +47,34 @@ This directory collects papers and code implementations related to robot learnin
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-11-27|[LaGarNet] LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening|[[pdf]](http://arxiv.org/abs/2611.37632v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[PDM] PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching|[[pdf]](http://arxiv.org/abs/2611.37622v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[Hyper-Dexterous] COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields|[[pdf]](http://arxiv.org/abs/2611.37941v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments|[[pdf]](http://arxiv.org/abs/2611.37955v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents|[[pdf]](http://arxiv.org/abs/2611.37509v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[Parvulus] Parvulus: A 10M-Scale World Action Model for Robot Manipulation|[[pdf]](http://arxiv.org/abs/2611.37870v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Bridging Stability and Flexibility in Deformable Object Robotics Grasping across FEM, SPH and Spring-Regularized SPH Models|[[pdf]](http://arxiv.org/abs/2611.37740v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Localization Is Sufficient for GPS-Denied Aerial Navigation|[[pdf]](http://arxiv.org/abs/2611.37888v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Safe Physical Human-Robot Rolling Technique on Realistic Human Models using Reinforcement Learning|[[pdf]](http://arxiv.org/abs/2611.37831v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[M-WAM] M-WAM: Motion-Centric World Action Model|[[pdf]](http://arxiv.org/abs/2611.37674v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[CMC-WAM] CMC-WAM: Causal Mechanism Coupling for World Action Models|[[pdf]](http://arxiv.org/abs/2611.37450v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Sharing the Spotlight: Evaluating Robot Shadow Art in a Shared Human-Robot Environment|[[pdf]](http://arxiv.org/abs/2611.37915v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[ADEPT] ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision|[[pdf]](http://arxiv.org/abs/2611.37849v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Reinforcement Learning for VLAs Requires Updating Only a Single Layer|[[pdf]](http://arxiv.org/abs/2611.37735v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[AMBI] AMBI: Anytime Model-Based $π$-Improvement|[[pdf]](http://arxiv.org/abs/2611.37844v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[Argus] Argus: From Rasterized-Camera Self-Play to Real-Camera Driving|[[pdf]](http://arxiv.org/abs/2611.37876v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Exploring the Potential of Multi-objective Optimization for Single-task Model Learning|[[pdf]](http://arxiv.org/abs/2611.37884v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Let Expert Confidence Guide LoRA Merging: Margin-Aware Spectral Adaptation|[[pdf]](http://arxiv.org/abs/2611.37767v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|A Proactive Longitudinal Clinical Agent for ICU Monitoring|[[pdf]](http://arxiv.org/abs/2611.37906v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[en] PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos|[[pdf]](http://arxiv.org/abs/2611.37686v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[Bowerbird] Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding|[[pdf]](http://arxiv.org/abs/2611.37943v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[en] TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks|[[pdf]](http://arxiv.org/abs/2611.37954v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[Mundo] Mundo: Towards Customizable World Models|[[pdf]](http://arxiv.org/abs/2611.37932v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|The Role of Recurrent Memory in Event-Based Vision|[[pdf]](http://arxiv.org/abs/2611.37880v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|Learning Maximal Lyapunov Functions for Deep Reinforcement Learning-based Controllers on Matrix Lie Groups|[[pdf]](http://arxiv.org/abs/2611.37732v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[ChemTriage] ChemTriage: Pre-Execution Feasibility and Safety Review of Chemical Synthesis Plans with Large Language Models|[[pdf]](http://arxiv.org/abs/2611.37553v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|[Conformal Cache] Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference|[[pdf]](http://arxiv.org/abs/2611.37574v1)|⚠️|⭐️⭐️⭐️|
+|2026-11-27|A Quantum Duality for Grokking Transformers|[[pdf]](http://arxiv.org/abs/2611.37934v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|[Task2Hand] Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design|[[pdf]](http://arxiv.org/abs/2611.27967v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|[Humanoid] Humanoid robots for safety-critical electrical switching: A perception-informed runtime constraint filter|[[pdf]](http://arxiv.org/abs/2611.27845v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|[NormFlowSDE] NormFlowSDE: Normalizing Flows for Amortized Bayesian State Estimation|[[pdf]](http://arxiv.org/abs/2611.27362v1)|⚠️|⭐️⭐️⭐️|
@@ -3553,6 +3581,6 @@ This directory collects papers and code implementations related to robot learnin
 
 ## 📊 Statistics
 
-- Total Papers: 3527
+- Total Papers: 3555
 - Code Implementations: 20
 - Last Updated: November 2026
