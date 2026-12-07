@@ -18,6 +18,15 @@
 
 |日期|标题|论文|代码|推荐指数|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-04|[PathoVERA] PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning|[[pdf]](http://arxiv.org/abs/2612.07869v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction|[[pdf]](http://arxiv.org/abs/2612.07719v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text|[[pdf]](http://arxiv.org/abs/2612.07618v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Unifying Reasoning and Planning through Energy Minimization|[[pdf]](http://arxiv.org/abs/2612.07853v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[STORM] STORM: Simplicial Topological Recurrent Models|[[pdf]](http://arxiv.org/abs/2612.07701v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[UrbanAtlas] UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing|[[pdf]](http://arxiv.org/abs/2612.07530v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements|[[pdf]](http://arxiv.org/abs/2612.07891v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[VDSG] VDSG: Towards Comprehensive Dense Video Caption Evaluation for Vision-Language Models via Video Directed Scene Graphs|[[pdf]](http://arxiv.org/abs/2612.07641v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[CodeV] CodeV: Taming Video Generation via Agentic Coding|[[pdf]](http://arxiv.org/abs/2612.07890v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|Structuring Robotic Harnesses Through Adversarial and Collaborative Play|[[pdf]](http://arxiv.org/abs/2611.37676v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|Rectifying Latent Dynamics inside Looped Transformers|[[pdf]](http://arxiv.org/abs/2611.37814v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[From Space to Math] From Space to Math: Teaching MLLMs to Abstract Spatial Reasoning as Mathematics|[[pdf]](http://arxiv.org/abs/2611.37699v1)|⚠️|⭐️⭐️⭐️|
@@ -787,6 +796,6 @@
 
 ## 📊 统计
 
-- 论文总数：766篇
+- 论文总数：775篇
 - 代码实现：5个
-- 最后更新：2026年11月
+- 最后更新：2026年12月

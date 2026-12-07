@@ -25,6 +25,11 @@ This directory collects papers and code implementations related to multimodal in
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-04|Belief-Based Geometric Policy Composition for Shared Autonomy|[[pdf]](http://arxiv.org/abs/2612.07790v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Language-driven quantification of tumor-infiltrating lymphocytes in breast cancer whole-slide images|[[pdf]](http://arxiv.org/abs/2612.07604v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning|[[pdf]](http://arxiv.org/abs/2612.07222v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Agent One Technical Report|[[pdf]](http://arxiv.org/abs/2612.07771v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding|[[pdf]](http://arxiv.org/abs/2612.07645v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[Metric-VLA] Metric-VLA: Closing the Loop Between 3D Object Pose and Action|[[pdf]](http://arxiv.org/abs/2611.37830v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[CoDex] CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation|[[pdf]](http://arxiv.org/abs/2611.37396v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|Where Do You Mean? Relational Belief Communication for Functional Robot Cooperation|[[pdf]](http://arxiv.org/abs/2611.37673v1)|⚠️|⭐️⭐️⭐️|
@@ -468,6 +473,6 @@ This directory collects papers and code implementations related to multimodal in
 
 ## 📊 Statistics
 
-- Total Papers: 443
+- Total Papers: 448
 - Code Implementations: 6
-- Last Updated: November 2026
+- Last Updated: December 2026

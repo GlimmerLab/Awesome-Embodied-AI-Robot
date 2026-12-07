@@ -22,6 +22,9 @@ This directory collects papers and code implementations related to task planning
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-04|[TempoLAM] TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation|[[pdf]](http://arxiv.org/abs/2612.07906v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers|[[pdf]](http://arxiv.org/abs/2612.07806v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Separating Rate from Signal in Per-Token Masking Schedules in Diffusion Language Models|[[pdf]](http://arxiv.org/abs/2612.07723v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-20|[Embodied-Harness] Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation|[[pdf]](http://arxiv.org/abs/2611.27689v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-13|A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space|[[pdf]](http://arxiv.org/abs/2611.18026v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-13|From AI-Enabled Remote Patient Monitoring Toward Agentic Robotics: Embodiment, Governance, and Care Integration|[[pdf]](http://arxiv.org/abs/2611.18484v1)|⚠️|⭐️⭐️⭐️|
@@ -359,6 +362,6 @@ This directory collects papers and code implementations related to task planning
 
 ## 📊 Statistics
 
-- Total Papers: 335
+- Total Papers: 338
 - Code Implementations: 6
-- Last Updated: November 2026
+- Last Updated: December 2026

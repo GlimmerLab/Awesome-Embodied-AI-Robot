@@ -47,6 +47,29 @@ This directory collects papers and code implementations related to robot learnin
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-04|[MorphMPC] MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control|[[pdf]](http://arxiv.org/abs/2612.07741v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[LiteVA] LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation|[[pdf]](http://arxiv.org/abs/2612.07734v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[Cléo] Cléo: From Robot-Use To Robot-Dev Agents|[[pdf]](http://arxiv.org/abs/2612.07934v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[AOPSI] AOPSI: Assisted On-Policy Self-Improvement for World Action Models|[[pdf]](http://arxiv.org/abs/2612.07980v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|One Reeds--Shepp Primitive at a Time: Learning Long-Horizon Closed-Loop Planning|[[pdf]](http://arxiv.org/abs/2612.07732v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[Beyond Pixels] Beyond Pixels: Grounding Video World Models with State-Centric Information|[[pdf]](http://arxiv.org/abs/2612.07837v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Denoising Predictive Coding: End-to-End Generative World Models|[[pdf]](http://arxiv.org/abs/2612.07941v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[EMG] EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation|[[pdf]](http://arxiv.org/abs/2612.07782v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Spiking neural network initialization for scale-invariant stabilization at any spike rate|[[pdf]](http://arxiv.org/abs/2612.07709v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[Feynman-0 Flash] Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks|[[pdf]](http://arxiv.org/abs/2612.07814v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction|[[pdf]](http://arxiv.org/abs/2612.07435v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models|[[pdf]](http://arxiv.org/abs/2612.07450v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation|[[pdf]](http://arxiv.org/abs/2612.07122v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] Learning Stunt Driving for Safe Autonomous Agile Maneuvers|[[pdf]](http://arxiv.org/abs/2612.07925v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor|[[pdf]](http://arxiv.org/abs/2612.07406v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows|[[pdf]](http://arxiv.org/abs/2612.07744v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|A Successor-Measure-Based Framework for Unsupervised RL|[[pdf]](http://arxiv.org/abs/2612.07822v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts|[[pdf]](http://arxiv.org/abs/2612.07748v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents|[[pdf]](http://arxiv.org/abs/2612.07885v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demographic Attribute Analysis|[[pdf]](http://arxiv.org/abs/2612.07856v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[BanglaMedKG] BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration|[[pdf]](http://arxiv.org/abs/2612.07882v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] StereoViT: Stereo Vision Transformer for Robust Robot Manipulation|[[pdf]](http://arxiv.org/abs/2612.07985v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[CutTex] CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights|[[pdf]](http://arxiv.org/abs/2612.07945v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[LaGarNet] LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening|[[pdf]](http://arxiv.org/abs/2611.37632v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[PDM] PDM: Improved Adversarial Imitation Learning for Legged Robots via Parallel-Policy Distribution Matching|[[pdf]](http://arxiv.org/abs/2611.37622v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[Hyper-Dexterous] COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields|[[pdf]](http://arxiv.org/abs/2611.37941v1)|⚠️|⭐️⭐️⭐️|
@@ -3581,6 +3604,6 @@ This directory collects papers and code implementations related to robot learnin
 
 ## 📊 Statistics
 
-- Total Papers: 3555
+- Total Papers: 3578
 - Code Implementations: 20
-- Last Updated: November 2026
+- Last Updated: December 2026

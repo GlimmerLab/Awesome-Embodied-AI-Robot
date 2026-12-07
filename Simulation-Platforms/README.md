@@ -39,6 +39,9 @@ This directory collects papers and code implementations related to simulation pl
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-04|[en] TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining|[[pdf]](http://arxiv.org/abs/2612.07347v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration|[[pdf]](http://arxiv.org/abs/2612.07646v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation|[[pdf]](http://arxiv.org/abs/2612.07594v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[Trajectory] CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation|[[pdf]](http://arxiv.org/abs/2611.37948v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[RoboHome] RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation|[[pdf]](http://arxiv.org/abs/2611.37700v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|Integrated planning and control for obstacle-aware spill-free liquid transport|[[pdf]](http://arxiv.org/abs/2611.37555v1)|⚠️|⭐️⭐️⭐️|
@@ -648,6 +651,6 @@ This directory collects papers and code implementations related to simulation pl
 
 ## 📊 Statistics
 
-- Total Papers: 623
+- Total Papers: 626
 - Code Implementations: 21
-- Last Updated: November 2026
+- Last Updated: December 2026

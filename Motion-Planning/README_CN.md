@@ -32,6 +32,7 @@
 
 |日期|标题|论文|代码|推荐指数|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-04|[en] Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour|[[pdf]](http://arxiv.org/abs/2612.07133v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[Humanoid] Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots|[[pdf]](http://arxiv.org/abs/2611.37799v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[ALV] ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision|[[pdf]](http://arxiv.org/abs/2611.37854v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|Exposure-Window Online Occupancy Calibration and Learned Backups for Safe Navigation Among Moving Obstacles|[[pdf]](http://arxiv.org/abs/2611.37657v1)|⚠️|⭐️⭐️⭐️|
@@ -656,6 +657,6 @@
 
 ## 📊 统计
 
-- 论文总数：631篇
+- 论文总数：632篇
 - 代码实现：8个
-- 最后更新：2026年11月
+- 最后更新：2026年12月

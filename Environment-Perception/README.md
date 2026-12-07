@@ -26,6 +26,13 @@ This directory collects papers and code implementations related to environment p
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-04|Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition|[[pdf]](http://arxiv.org/abs/2612.07820v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] Self-Adaptive Online Continual Learning with Certified Timeliness on Embedded GPUs|[[pdf]](http://arxiv.org/abs/2612.07583v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains|[[pdf]](http://arxiv.org/abs/2612.07930v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning|[[pdf]](http://arxiv.org/abs/2612.07823v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[ReGIC] ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction|[[pdf]](http://arxiv.org/abs/2612.07983v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout|[[pdf]](http://arxiv.org/abs/2612.07931v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-04|[en] Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents|[[pdf]](http://arxiv.org/abs/2612.07807v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[en] On the Design, Control, and Experimental Evaluation of a Soft, VLM-Driven Reconfigurable Shock-Absorbing Exoskeleton for UAVs|[[pdf]](http://arxiv.org/abs/2611.37358v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[en] Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G|[[pdf]](http://arxiv.org/abs/2611.37337v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[en] The Spindle Lidar Codec: Point Cloud Compression for Spinning Lidars|[[pdf]](http://arxiv.org/abs/2611.37689v1)|⚠️|⭐️⭐️⭐️|
@@ -518,6 +525,6 @@ This directory collects papers and code implementations related to environment p
 
 ## 📊 Statistics
 
-- Total Papers: 494
+- Total Papers: 501
 - Code Implementations: 8
-- Last Updated: November 2026
+- Last Updated: December 2026
