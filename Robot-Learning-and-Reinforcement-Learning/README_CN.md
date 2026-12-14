@@ -47,6 +47,37 @@
 
 |日期|标题|论文|代码|推荐指数|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-11|[Humanoid] Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot|[[pdf]](http://arxiv.org/abs/2612.18668v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations|[[pdf]](http://arxiv.org/abs/2612.18506v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[Trajectory] EmbodiChain: Generative Simulation and Model Learning for Physical AI|[[pdf]](http://arxiv.org/abs/2612.18550v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[Humanoid] DexAnchor: Relation-Space Retargeting for Body-Referenced Geometry on Dexterous Humanoids|[[pdf]](http://arxiv.org/abs/2612.18819v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[Lento 1.0] Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces|[[pdf]](http://arxiv.org/abs/2612.18627v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[PLAMI] PLAMI: Efficient Robot Agents for Long-Horizon Manipulation|[[pdf]](http://arxiv.org/abs/2612.19034v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[Humanoid] PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints|[[pdf]](http://arxiv.org/abs/2612.18951v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Asymptotically Optimal Sampling-Based Motion Planning by Anytime Incremental Lazy Bidirectional Heuristic Search|[[pdf]](http://arxiv.org/abs/2612.18940v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Reinforcement Learning of Reduced-Order Models for Frontal-Plane Stability of Bipedal Systems|[[pdf]](http://arxiv.org/abs/2612.18815v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[SLEEVE] SLEEVE: Robot-Gated Interventions from Critic Value Trends in Reinforcement Learning|[[pdf]](http://arxiv.org/abs/2612.18798v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[Sound2Place] Sound2Place: Learning Gentle and Stable Robotic Placement from Contact Audio Rewards|[[pdf]](http://arxiv.org/abs/2612.18391v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Adaptive Frame-Rate for Real-Time Streaming Vision-Language Models|[[pdf]](http://arxiv.org/abs/2612.18710v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|A diffusion model based on quantum-channel corruption: Application to oral cancer images|[[pdf]](http://arxiv.org/abs/2612.18757v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[PolyCoSci] PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics|[[pdf]](http://arxiv.org/abs/2612.19022v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[SSTC] SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks|[[pdf]](http://arxiv.org/abs/2612.19015v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[MechAudit] MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders|[[pdf]](http://arxiv.org/abs/2612.18756v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models|[[pdf]](http://arxiv.org/abs/2612.18958v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Coordinating RL Agents through Scalable Inference-Time Search|[[pdf]](http://arxiv.org/abs/2612.18577v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[The Scar of RL] The Scar of RL: Membership Inference Attack for Reasoning Models|[[pdf]](http://arxiv.org/abs/2612.18954v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[L2Ofor2SP] L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse|[[pdf]](http://arxiv.org/abs/2612.18998v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Learning Inference Clocks for Finite-Step Generative ODEs|[[pdf]](http://arxiv.org/abs/2612.18839v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Autonomous Blood Suction in Robot-Assisted Minimally Invasive Surgery via a Continuum Robot|[[pdf]](http://arxiv.org/abs/2612.18894v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2|[[pdf]](http://arxiv.org/abs/2612.18975v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[cNODE] cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction|[[pdf]](http://arxiv.org/abs/2612.18908v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[SCHetch] SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images|[[pdf]](http://arxiv.org/abs/2612.19037v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[ImIBR] ImIBR: Inter-modal Information Bottleneck Reconstruction Framework for Robust Multimodal Learning with Incomplete Modalities|[[pdf]](http://arxiv.org/abs/2612.18843v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[en] Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing|[[pdf]](http://arxiv.org/abs/2612.19001v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Token-Level Evidential Support Is Linearly Decodable from the Residual Stream|[[pdf]](http://arxiv.org/abs/2612.18702v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[en] ArcheOne-3D: Grounding Any 3D Object in the Wild|[[pdf]](http://arxiv.org/abs/2612.19038v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[en] CoSeek: Belief-Guided Regional Coordination for Decentralized Multi-Robot Target Search under Limited Communication|[[pdf]](http://arxiv.org/abs/2612.18679v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute|[[pdf]](http://arxiv.org/abs/2612.18784v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|[MorphMPC] MorphMPC: Morphology-Aware Dexterity Transfer Across Embodiments via Differentiable Contact Model Predictive Control|[[pdf]](http://arxiv.org/abs/2612.07741v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|[LiteVA] LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation|[[pdf]](http://arxiv.org/abs/2612.07734v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|[Cléo] Cléo: From Robot-Use To Robot-Dev Agents|[[pdf]](http://arxiv.org/abs/2612.07934v1)|⚠️|⭐️⭐️⭐️|
@@ -3604,6 +3635,6 @@
 
 ## 📊 统计
 
-- 论文总数：3578篇
+- 论文总数：3609篇
 - 代码实现：20个
 - 最后更新：2026年12月

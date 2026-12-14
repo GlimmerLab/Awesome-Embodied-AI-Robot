@@ -22,6 +22,8 @@ This directory collects papers and code implementations related to task planning
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-11|Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation|[[pdf]](http://arxiv.org/abs/2612.19032v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Containing Rogue AI Swarms with Defender Agents|[[pdf]](http://arxiv.org/abs/2612.18956v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|[TempoLAM] TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation|[[pdf]](http://arxiv.org/abs/2612.07906v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers|[[pdf]](http://arxiv.org/abs/2612.07806v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Separating Rate from Signal in Per-Token Masking Schedules in Diffusion Language Models|[[pdf]](http://arxiv.org/abs/2612.07723v1)|⚠️|⭐️⭐️⭐️|
@@ -362,6 +364,6 @@ This directory collects papers and code implementations related to task planning
 
 ## 📊 Statistics
 
-- Total Papers: 338
+- Total Papers: 340
 - Code Implementations: 6
 - Last Updated: December 2026

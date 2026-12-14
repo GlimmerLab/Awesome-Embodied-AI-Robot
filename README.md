@@ -38,8 +38,8 @@ Embodied AI research involves multiple interconnected domains:
 
 ## Statistics
 
-- Total Papers: 6917
-- Code Implementations: 6899
+- Total Papers: 6974
+- Code Implementations: 6956
 
 ## Citation
 

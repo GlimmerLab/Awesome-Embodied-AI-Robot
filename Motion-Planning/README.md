@@ -32,6 +32,14 @@ This directory collects papers and code implementations related to motion planni
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-11|[$Σ$-0] $Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration|[[pdf]](http://arxiv.org/abs/2612.18396v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[Humanoid] Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting|[[pdf]](http://arxiv.org/abs/2612.18778v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[Humanoid] SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients|[[pdf]](http://arxiv.org/abs/2612.18505v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[MANTA] MANTA: A Rideable Mobile Manipulator Equipped with a Hyper-Redundant Tail Shared for Manipulation, Transport, and Mobility Assistance|[[pdf]](http://arxiv.org/abs/2612.18388v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[RSI-Compass] RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement|[[pdf]](http://arxiv.org/abs/2612.18769v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting|[[pdf]](http://arxiv.org/abs/2612.18959v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[GUTooth] GUTooth: 3D Teeth Segmentation via Geometric Unwrapping|[[pdf]](http://arxiv.org/abs/2612.18635v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[en] Closed-Loop Symbolic Cost Learning for Bimanual Trajectory Optimization|[[pdf]](http://arxiv.org/abs/2612.18632v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|[en] Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour|[[pdf]](http://arxiv.org/abs/2612.07133v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[Humanoid] Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots|[[pdf]](http://arxiv.org/abs/2611.37799v1)|⚠️|⭐️⭐️⭐️|
 |2026-11-27|[ALV] ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision|[[pdf]](http://arxiv.org/abs/2611.37854v1)|⚠️|⭐️⭐️⭐️|
@@ -657,6 +665,6 @@ This directory collects papers and code implementations related to motion planni
 
 ## 📊 Statistics
 
-- Total Papers: 632
+- Total Papers: 640
 - Code Implementations: 8
 - Last Updated: December 2026

@@ -39,6 +39,12 @@ This directory collects papers and code implementations related to simulation pl
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-11|Experimental Validation of a Hybrid Geometric Computed Torque Controller for a Quadrotor with an Attached 2-DOF Robot Manipulator|[[pdf]](http://arxiv.org/abs/2612.18377v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Simulation and Planning of Soft Growing Robots with Movable Objects|[[pdf]](http://arxiv.org/abs/2612.18926v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Physics-Based Modeling and Simulation Framework for Variable-Topology Planetary Aerobot Analyses|[[pdf]](http://arxiv.org/abs/2612.18637v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|When Should a NOVA Classifier Abstain? Benchmarking Model Uncertainty Against Expert Disagreement|[[pdf]](http://arxiv.org/abs/2612.18949v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[TRACER] TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection|[[pdf]](http://arxiv.org/abs/2612.18922v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification|[[pdf]](http://arxiv.org/abs/2612.18876v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|[en] TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining|[[pdf]](http://arxiv.org/abs/2612.07347v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration|[[pdf]](http://arxiv.org/abs/2612.07646v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation|[[pdf]](http://arxiv.org/abs/2612.07594v1)|⚠️|⭐️⭐️⭐️|
@@ -651,6 +657,6 @@ This directory collects papers and code implementations related to simulation pl
 
 ## 📊 Statistics
 
-- Total Papers: 626
+- Total Papers: 632
 - Code Implementations: 21
 - Last Updated: December 2026

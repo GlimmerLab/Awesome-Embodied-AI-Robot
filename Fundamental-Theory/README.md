@@ -18,6 +18,11 @@ This directory collects papers and code implementations related to fundamental t
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-11|[HarnessKG] HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering|[[pdf]](http://arxiv.org/abs/2612.19018v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models|[[pdf]](http://arxiv.org/abs/2612.18807v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[Qwen-Image-2.1] Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model|[[pdf]](http://arxiv.org/abs/2612.18943v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[MALiBU3D] MALiBU3D: A Multitask Aerial LiDAR Benchmark for Large-Scale 3D Scene Understanding|[[pdf]](http://arxiv.org/abs/2612.18889v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Artificial Intelligence for Decision Support in Command and Control Systems|[[pdf]](http://arxiv.org/abs/2612.18688v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|[PathoVERA] PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning|[[pdf]](http://arxiv.org/abs/2612.07869v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction|[[pdf]](http://arxiv.org/abs/2612.07719v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text|[[pdf]](http://arxiv.org/abs/2612.07618v1)|⚠️|⭐️⭐️⭐️|
@@ -796,6 +801,6 @@ This directory collects papers and code implementations related to fundamental t
 
 ## 📊 Statistics
 
-- Total Papers: 775
+- Total Papers: 780
 - Code Implementations: 5
 - Last Updated: December 2026

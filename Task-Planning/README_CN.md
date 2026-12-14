@@ -22,6 +22,8 @@
 
 |日期|标题|论文|代码|推荐指数|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-11|Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation|[[pdf]](http://arxiv.org/abs/2612.19032v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|Containing Rogue AI Swarms with Defender Agents|[[pdf]](http://arxiv.org/abs/2612.18956v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|[TempoLAM] TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation|[[pdf]](http://arxiv.org/abs/2612.07906v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers|[[pdf]](http://arxiv.org/abs/2612.07806v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Separating Rate from Signal in Per-Token Masking Schedules in Diffusion Language Models|[[pdf]](http://arxiv.org/abs/2612.07723v1)|⚠️|⭐️⭐️⭐️|
@@ -362,6 +364,6 @@
 
 ## 📊 统计
 
-- 论文总数：338篇
+- 论文总数：340篇
 - 代码实现：6个
 - 最后更新：2026年12月

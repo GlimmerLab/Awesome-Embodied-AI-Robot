@@ -25,6 +25,9 @@
 
 |日期|标题|论文|代码|推荐指数|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-11|Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations|[[pdf]](http://arxiv.org/abs/2612.18383v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[en] Highly Stretchable Additively Manufactured Capacitive Proximity and Tactile Sensors for Soft Robotic Systems|[[pdf]](http://arxiv.org/abs/2612.18760v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[LesionCompass] LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models|[[pdf]](http://arxiv.org/abs/2612.18862v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Belief-Based Geometric Policy Composition for Shared Autonomy|[[pdf]](http://arxiv.org/abs/2612.07790v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Language-driven quantification of tumor-infiltrating lymphocytes in breast cancer whole-slide images|[[pdf]](http://arxiv.org/abs/2612.07604v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|[en] STIER: Stereo-Anchored, Identity-Aware Metric 4D Hand Egocentric Reconstruction for Robot Learning|[[pdf]](http://arxiv.org/abs/2612.07222v1)|⚠️|⭐️⭐️⭐️|
@@ -473,6 +476,6 @@
 
 ## 📊 统计
 
-- 论文总数：448篇
+- 论文总数：451篇
 - 代码实现：6个
 - 最后更新：2026年12月

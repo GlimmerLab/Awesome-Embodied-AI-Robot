@@ -26,6 +26,8 @@
 
 |日期|标题|论文|代码|推荐指数|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-11|[LiveSpace] LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence|[[pdf]](http://arxiv.org/abs/2612.18693v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-11|[DAMoE-DETR] DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection|[[pdf]](http://arxiv.org/abs/2612.18621v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition|[[pdf]](http://arxiv.org/abs/2612.07820v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|[en] Self-Adaptive Online Continual Learning with Certified Timeliness on Embedded GPUs|[[pdf]](http://arxiv.org/abs/2612.07583v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains|[[pdf]](http://arxiv.org/abs/2612.07930v1)|⚠️|⭐️⭐️⭐️|
@@ -525,6 +527,6 @@
 
 ## 📊 统计
 
-- 论文总数：501篇
+- 论文总数：503篇
 - 代码实现：8个
 - 最后更新：2026年12月
