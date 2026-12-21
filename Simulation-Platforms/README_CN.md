@@ -39,6 +39,12 @@
 
 |日期|标题|论文|代码|推荐指数|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-18|A mazing swarm transports a payload to target using embodied and decentralized interactions|[[pdf]](http://arxiv.org/abs/2612.30835v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] Beyond Physical Feasibility: Choquet-Calibrated Behavioral Admissibility for Constrained Diffusion Planning|[[pdf]](http://arxiv.org/abs/2612.30418v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|A scalable architecture for learning economic world models|[[pdf]](http://arxiv.org/abs/2612.31123v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[MedCOBE] MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment|[[pdf]](http://arxiv.org/abs/2612.30989v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] PICS: a billion-scale 3D point cloud dataset of synthetic indoor environments|[[pdf]](http://arxiv.org/abs/2612.30678v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding|[[pdf]](http://arxiv.org/abs/2612.30745v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|Experimental Validation of a Hybrid Geometric Computed Torque Controller for a Quadrotor with an Attached 2-DOF Robot Manipulator|[[pdf]](http://arxiv.org/abs/2612.18377v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|Simulation and Planning of Soft Growing Robots with Movable Objects|[[pdf]](http://arxiv.org/abs/2612.18926v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|Physics-Based Modeling and Simulation Framework for Variable-Topology Planetary Aerobot Analyses|[[pdf]](http://arxiv.org/abs/2612.18637v1)|⚠️|⭐️⭐️⭐️|
@@ -657,6 +663,6 @@
 
 ## 📊 统计
 
-- 论文总数：632篇
+- 论文总数：638篇
 - 代码实现：21个
 - 最后更新：2026年12月

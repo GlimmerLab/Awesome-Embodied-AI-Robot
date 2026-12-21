@@ -26,6 +26,9 @@ This directory collects papers and code implementations related to environment p
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-18|[en] CrossTTT: Cross-Embodiment Adaptation via Task-Agnostic Test-Time Training|[[pdf]](http://arxiv.org/abs/2612.30624v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM|[[pdf]](http://arxiv.org/abs/2612.30703v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Trajectory-Aware Universal Adversarial Attack against Query-Based Multi-Object Tracking|[[pdf]](http://arxiv.org/abs/2612.30853v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|[LiveSpace] LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence|[[pdf]](http://arxiv.org/abs/2612.18693v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|[DAMoE-DETR] DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection|[[pdf]](http://arxiv.org/abs/2612.18621v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition|[[pdf]](http://arxiv.org/abs/2612.07820v1)|⚠️|⭐️⭐️⭐️|
@@ -527,6 +530,6 @@ This directory collects papers and code implementations related to environment p
 
 ## 📊 Statistics
 
-- Total Papers: 503
+- Total Papers: 506
 - Code Implementations: 8
 - Last Updated: December 2026

@@ -32,6 +32,9 @@ This directory collects papers and code implementations related to motion planni
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-18|[en] PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose|[[pdf]](http://arxiv.org/abs/2612.30626v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] Predictive Auxiliary Objective for Payload-Adaptive Multi-Motion Humanoid Balancing|[[pdf]](http://arxiv.org/abs/2612.30428v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Layer-wise Client Geometry for Personalized Federated Learning|[[pdf]](http://arxiv.org/abs/2612.30702v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|[$Σ$-0] $Σ$-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration|[[pdf]](http://arxiv.org/abs/2612.18396v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|[Humanoid] Dynamic Whole-Body Optimization for Humanoid Heavy Lifting: Real-Time Control and Dynamic Retargeting|[[pdf]](http://arxiv.org/abs/2612.18778v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|[Humanoid] SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients|[[pdf]](http://arxiv.org/abs/2612.18505v1)|⚠️|⭐️⭐️⭐️|
@@ -665,6 +668,6 @@ This directory collects papers and code implementations related to motion planni
 
 ## 📊 Statistics
 
-- Total Papers: 640
+- Total Papers: 643
 - Code Implementations: 8
 - Last Updated: December 2026

@@ -18,6 +18,14 @@
 
 |日期|标题|论文|代码|推荐指数|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-18|[SpatialAfford] SpatialAfford: Unified Spatial Context Parsing for 3D Affordance Grounding|[[pdf]](http://arxiv.org/abs/2612.30950v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Onboard 3D Spatial Reasoning for Safe and Interactive Language-Guided UAV Planning|[[pdf]](http://arxiv.org/abs/2612.30970v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[ExecWorld] ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback|[[pdf]](http://arxiv.org/abs/2612.31059v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Conformal Preference Weighting for Label-Noise-Robust Direct Preference Optimization|[[pdf]](http://arxiv.org/abs/2612.30959v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[UREA] UREA: Read Like a Chemist, Commit Like a Compiler|[[pdf]](http://arxiv.org/abs/2612.30952v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data|[[pdf]](http://arxiv.org/abs/2612.31040v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Evidence-Guided Scientific Agents for Molecular Photophysics|[[pdf]](http://arxiv.org/abs/2612.31142v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining|[[pdf]](http://arxiv.org/abs/2612.31108v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|[HarnessKG] HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering|[[pdf]](http://arxiv.org/abs/2612.19018v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models|[[pdf]](http://arxiv.org/abs/2612.18807v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|[Qwen-Image-2.1] Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model|[[pdf]](http://arxiv.org/abs/2612.18943v1)|⚠️|⭐️⭐️⭐️|
@@ -801,6 +809,6 @@
 
 ## 📊 统计
 
-- 论文总数：780篇
+- 论文总数：788篇
 - 代码实现：5个
 - 最后更新：2026年12月

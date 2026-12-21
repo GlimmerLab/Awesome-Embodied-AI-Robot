@@ -47,6 +47,33 @@ This directory collects papers and code implementations related to robot learnin
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-18|Learning-Based Cost Functions for Improved Autonomous Navigation in Confined Terrains|[[pdf]](http://arxiv.org/abs/2612.31010v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Latent-Space Action Optimization under Implicit Constraints for Robotic Manipulation|[[pdf]](http://arxiv.org/abs/2612.30861v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation|[[pdf]](http://arxiv.org/abs/2612.31068v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use|[[pdf]](http://arxiv.org/abs/2612.30865v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Training-Free Speedup for Retrieval-Augmented Generation with Staged Parallel Speculation|[[pdf]](http://arxiv.org/abs/2612.30830v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[Res-JEPA] Res-JEPA: Residual Prediction for Latent World Modeling|[[pdf]](http://arxiv.org/abs/2612.30832v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|A four-branch contrastive learning framework for metabolite identification from tandem mass spectra|[[pdf]](http://arxiv.org/abs/2612.30890v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[Certified Taps] Certified Taps: Private White-Box Monitoring for Agentic Supply Chains|[[pdf]](http://arxiv.org/abs/2612.31144v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics|[[pdf]](http://arxiv.org/abs/2612.31136v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Designing Digital Journalistic Agents: A Three-Country Experiment on Audience Preferences for AI Interlocutors in the News|[[pdf]](http://arxiv.org/abs/2612.31028v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control|[[pdf]](http://arxiv.org/abs/2612.30622v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models|[[pdf]](http://arxiv.org/abs/2612.30380v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] PolicyProbe: Using Robot Policies to Prioritize and Evaluate Explanations of Embodied Skill|[[pdf]](http://arxiv.org/abs/2612.30529v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models|[[pdf]](http://arxiv.org/abs/2612.30686v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] Solis: Streaming Unified World Models for Robotic Interaction|[[pdf]](http://arxiv.org/abs/2612.30630v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] Equipment-Aware Whole-Body Learning for Humanoid Maneuvering of Nonholonomic Wheeled Equipment|[[pdf]](http://arxiv.org/abs/2612.30814v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] REPEAT: A Real-World Evaluation Platform for Extensive Autonomous Trials|[[pdf]](http://arxiv.org/abs/2612.30665v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] GFC: Geometry-First Corruption for Generative Imitation Learning|[[pdf]](http://arxiv.org/abs/2612.31145v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Challenging the Limits of Reliable CNN Classification for a Hidden Long-Range Order|[[pdf]](http://arxiv.org/abs/2612.31014v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Walking and Running on Yielding and Fluidizing Ground|[[pdf]](http://arxiv.org/abs/2612.31180v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|A Neuron Is Not a Feature, and a Feature Has No Edge: Building Elements in One Block of FLUX.2|[[pdf]](http://arxiv.org/abs/2612.31026v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|AI Negotiators on eBay: Market Data versus General Intelligence|[[pdf]](http://arxiv.org/abs/2612.31168v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[SAE-Locked LoRA] SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing|[[pdf]](http://arxiv.org/abs/2612.31107v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] hudini: Recovering da Vinci Xi System State from the Heads-Up Display in Surgical Video|[[pdf]](http://arxiv.org/abs/2612.30969v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation|[[pdf]](http://arxiv.org/abs/2612.30655v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[WorldMirror 3] WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention|[[pdf]](http://arxiv.org/abs/2612.30758v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[ViSPaC] ViSPaC: Visual Spatial Pose Codec for Camera-Controlled Video Generation|[[pdf]](http://arxiv.org/abs/2612.30852v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|[Humanoid] Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot|[[pdf]](http://arxiv.org/abs/2612.18668v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations|[[pdf]](http://arxiv.org/abs/2612.18506v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|[Trajectory] EmbodiChain: Generative Simulation and Model Learning for Physical AI|[[pdf]](http://arxiv.org/abs/2612.18550v1)|⚠️|⭐️⭐️⭐️|
@@ -3635,6 +3662,6 @@ This directory collects papers and code implementations related to robot learnin
 
 ## 📊 Statistics
 
-- Total Papers: 3609
+- Total Papers: 3636
 - Code Implementations: 20
 - Last Updated: December 2026

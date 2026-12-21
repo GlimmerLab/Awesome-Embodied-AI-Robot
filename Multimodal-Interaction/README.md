@@ -25,6 +25,14 @@ This directory collects papers and code implementations related to multimodal in
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-18|[Villanova-2B] Villanova-2B: European Open Multilingual and Multimodal Language Models|[[pdf]](http://arxiv.org/abs/2612.31152v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Diagnosing Medical Domain Adaptation in Vision-Language Models via Partial Information Decomposition|[[pdf]](http://arxiv.org/abs/2612.31046v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[Syxplain] Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression|[[pdf]](http://arxiv.org/abs/2612.31030v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] HeyCine: Language-Directed Embodied Cinematography via Progress-Grounded Relational Control|[[pdf]](http://arxiv.org/abs/2612.30436v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|A Wrong Turn in Addition: Generation, Routing, and Correction of Arithmetic Errors in LLMs|[[pdf]](http://arxiv.org/abs/2612.30827v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[EMDiT] EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding|[[pdf]](http://arxiv.org/abs/2612.30935v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|Agentic Proofreading for Live-Cell Microscopy Tracking|[[pdf]](http://arxiv.org/abs/2612.30657v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[SpaceNeXt] SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency|[[pdf]](http://arxiv.org/abs/2612.30876v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations|[[pdf]](http://arxiv.org/abs/2612.18383v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|[en] Highly Stretchable Additively Manufactured Capacitive Proximity and Tactile Sensors for Soft Robotic Systems|[[pdf]](http://arxiv.org/abs/2612.18760v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|[LesionCompass] LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models|[[pdf]](http://arxiv.org/abs/2612.18862v1)|⚠️|⭐️⭐️⭐️|
@@ -476,6 +484,6 @@ This directory collects papers and code implementations related to multimodal in
 
 ## 📊 Statistics
 
-- Total Papers: 451
+- Total Papers: 459
 - Code Implementations: 6
 - Last Updated: December 2026

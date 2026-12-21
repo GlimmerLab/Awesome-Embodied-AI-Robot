@@ -22,6 +22,8 @@ This directory collects papers and code implementations related to task planning
 
 |Date|Title|Paper|Code|Rating|
 |:---:|:---:|:---:|:---:|:---:|
+|2026-12-18|Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents|[[pdf]](http://arxiv.org/abs/2612.31172v1)|⚠️|⭐️⭐️⭐️|
+|2026-12-18|[en] Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs|[[pdf]](http://arxiv.org/abs/2612.30683v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation|[[pdf]](http://arxiv.org/abs/2612.19032v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-11|Containing Rogue AI Swarms with Defender Agents|[[pdf]](http://arxiv.org/abs/2612.18956v1)|⚠️|⭐️⭐️⭐️|
 |2026-12-04|[TempoLAM] TempoLAM: Stable Event Content and Adaptive Temporal Alignment for Long-Horizon Manipulation|[[pdf]](http://arxiv.org/abs/2612.07906v1)|⚠️|⭐️⭐️⭐️|
@@ -364,6 +366,6 @@ This directory collects papers and code implementations related to task planning
 
 ## 📊 Statistics
 
-- Total Papers: 340
+- Total Papers: 342
 - Code Implementations: 6
 - Last Updated: December 2026
